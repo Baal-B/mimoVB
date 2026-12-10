@@ -1,0 +1,11 @@
+# Optional: computer use (Kitty). Windows only.
+# Install into agent/.venv, then start MyAgent with MYAGENT_COMPUTER_USE=1.
+pywinauto          # reads the buttons and text of windows (UI Automation)
+pyautogui          # mouse and keyboard
+pyperclip          # clipboard (long text)
+mss                # screenshots
+pillow
+numpy
+requests           # talks to Ollama for Kitty's own planning
+playwright         # Kitty's own browser (uses the Microsoft Edge already installed)
+pycaw              # exact volume control

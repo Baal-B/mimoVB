@@ -1,0 +1,63 @@
+/* Warm, grounded palette sampled to complement Omar's cream shirt, dark hair,
+   espresso frames and softly lit skin tones. */
+@import "@fontsource/fredoka/500.css";
+@import "@fontsource/fredoka/600.css";
+@import "@fontsource/nunito/400.css";
+@import "@fontsource/nunito/600.css";
+@import "@fontsource/nunito/700.css";
+
+:root {
+  --ink: #302A24;
+  --ink-soft: #695B4F;
+  --ink-faint: #897B6E;
+  --sky: #EAE1D6;
+  --paper: #FBF8F2;
+  --mint: #A9BA9D;
+  --mint-deep: #5B7352;
+  --coral: #C98A69;
+  --butter: #E7BF78;
+  --blush: #D6A6A0;
+
+  --cocoa: #40362D;
+  --cocoa-hover: #58483B;
+  --cocoa-edge: #28221D;
+  --sage: #BBC7B2;
+  --sage-edge: #93A087;
+  --sage-tint: #E9EEE5;
+  --blush-tint: #F2E5DE;
+  --blush-edge: #DFC9BB;
+  --peach-tint: #F7E9D9;
+  --line-soft: #DED1C3;
+
+  --font-display: "Fredoka", "Nunito", system-ui, sans-serif;
+  --font-body: "Nunito", system-ui, sans-serif;
+  --fs-xs: 12px;
+  --fs-sm: 14px;
+  --fs-md: 16px;
+  --fs-lg: 20px;
+  --fs-xl: 28px;
+
+  --line: 3px solid var(--ink);
+  --r-sm: 12px;
+  --r-md: 20px;
+  --r-lg: 32px;
+  --pop: 0 4px 0 var(--ink);
+  --pop-sm: 0 3px 0 var(--ink);
+
+}
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; }
+body {
+  font-family: var(--font-body);
+  font-size: var(--fs-md);
+  color: var(--ink);
+  background: var(--sky);
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3 { font-family: var(--font-display); font-weight: 600; margin: 0; line-height: 1.15; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; border-radius: 8px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
